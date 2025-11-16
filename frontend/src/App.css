@@ -1,0 +1,83 @@
+/* App.css - Minimal styles for the main App component */
+.App {
+  text-align: center;
+}
+
+/* Global Button Overrides - Website Color Scheme */
+.btn-primary {
+  background-color: #7C6A46 !important;
+  border-color: #7C6A46 !important;
+}
+
+.btn-primary:hover {
+  background-color: #695839 !important;
+  border-color: #695839 !important;
+}
+
+.btn-primary:focus {
+  background-color: #7C6A46 !important;
+  border-color: #7C6A46 !important;
+  box-shadow: 0 0 0 0.2rem rgba(124, 106, 70, 0.25) !important;
+}
+
+.btn-outline-primary {
+  color: #7C6A46 !important;
+  border-color: #7C6A46 !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: #7C6A46 !important;
+  border-color: #7C6A46 !important;
+}
+
+.btn-outline-primary:focus {
+  color: #7C6A46 !important;
+  border-color: #7C6A46 !important;
+  box-shadow: 0 0 0 0.2rem rgba(124, 106, 70, 0.25) !important;
+}
+
+/* Global Badge Overrides - Website Color Scheme */
+.badge {
+  background-color: #7C6A46 !important;
+  color: white !important;
+}
+
+.badge.bg-primary {
+  background-color: #7C6A46 !important;
+  color: white !important;
+}
+
+.badge.bg-secondary {
+  background-color: #7C6A46 !important;
+  color: white !important;
+}
+
+.badge.bg-success {
+  background-color: #7C6A46 !important;
+  color: white !important;
+}
+
+.badge.bg-info {
+  background-color: #7C6A46 !important;
+  color: white !important;
+}
+
+.badge.bg-warning {
+  background-color: #7C6A46 !important;
+  color: white !important;
+}
+
+.badge.bg-danger {
+  background-color: #7C6A46 !important;
+  color: white !important;
+}
+
+.badge.bg-light {
+  background-color: #7C6A46 !important;
+  color: white !important;
+}
+
+.badge.bg-dark {
+  background-color: #7C6A46 !important;
+  color: white !important;
+}
